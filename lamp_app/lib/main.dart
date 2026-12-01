@@ -67,4 +67,4 @@ class _AuthGate extends StatelessWidget {
     );
   }
 }
-// [Auto-Sync] Diagnostic check passed at 2026-12-01 09:54:11
+// [Auto-Sync] Diagnostic check passed at 2026-12-01 09:55:30
