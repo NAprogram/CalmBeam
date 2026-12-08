@@ -115,4 +115,4 @@ class FirebaseService {
     }
   }
 }
-// [Auto-Sync] Diagnostic check passed at 2026-12-08 10:02:37
+// [Auto-Sync] Diagnostic check passed at 2026-12-08 10:05:26
