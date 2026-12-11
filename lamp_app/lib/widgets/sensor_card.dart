@@ -136,4 +136,4 @@ class SensorCard extends StatelessWidget {
     );
   }
 }
-// [Auto-Sync] Diagnostic check passed at 2026-12-11 09:12:49
+// [Auto-Sync] Diagnostic check passed at 2026-12-11 09:14:16
